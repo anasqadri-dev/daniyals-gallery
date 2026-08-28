@@ -28,12 +28,12 @@ const faqs = [
   {
     question: "What album options are available?",
     answer:
-      "We offer digital albums, premium printed albums (30 pages), and luxury albums (50 pages) with leather binding. Custom options are also available upon request.",
+      "We offer 10 sheet album, 12 sheet album, & 15 sheet album. Custom options are also available upon request.",
   },
   {
     question: "Do you travel for destination weddings?",
     answer:
-      "Yes, we cover destination weddings across Pakistan and internationally. Travel and accommodation costs are additional and discussed during booking.",
+      "Yes, destination weddings are covered by my team across Pakistan and internationally. Travel and accommodation costs are additional and discussed during booking.",
   },
 ];
 
