@@ -2,7 +2,7 @@
 
 > A premium, cinematic wedding photography studio website — built as a freelance client project for Daniyal's Gallery, a Sukkur-based wedding photography and films studio.
 
-**Live site:** 
+**Live site:** [Click Me](https://daniyals-gallery.vercel.app/)
 
 **Studio Instagram:** [@daniyals_gallery](https://www.instagram.com/daniyals_gallery/)
 
